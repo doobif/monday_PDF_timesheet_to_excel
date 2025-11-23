@@ -1,0 +1,5 @@
+{
+  "name": "Smart Timesheet Generator",
+  "description": "Generates monthly work card Excel files with AI-powered text parsing for shifts.",
+  "requestFramePermissions": []
+}
